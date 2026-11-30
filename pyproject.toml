@@ -235,7 +235,7 @@ exclude = [
     "setup.py",
     "src/ecu_hockey_calendar/_version.py",
     "tests",
-    "tools"
+    "tools",
 ]
 color = true
 verbose = 2
