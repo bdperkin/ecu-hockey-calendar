@@ -1,7 +1,7 @@
 {
   "primary_team": "East Carolina University",
   "season": null,
-  "total_games": 178,
+  "total_games": 181,
   "filters": {
     "season": null,
     "opponent": null,
@@ -6366,9 +6366,9 @@
       "tickets_url": "https://www.ecuhockey.com/tickets"
     },
     {
-      "game_id": "game-vs-duke-on-01082027-mry1cna4",
+      "game_id": "ecu-home-duke-university-20270108",
       "season": "2026-2027",
-      "start_time": "2027-01-08T21:45:00Z",
+      "start_time": "2027-01-08T22:00:00Z",
       "home_team": {
         "name": "East Carolina University",
         "city": "Greenville",
@@ -6402,7 +6402,46 @@
       "tickets_url": "https://www.ecuhockey.com/tickets"
     },
     {
-      "game_id": "ecu-away-georgia-tech-20270123",
+      "game_id": "game-vs-duke-on-01082027-mry1cna4",
+      "season": "2026-2027",
+      "start_time": "2027-01-10T03:45:00Z",
+      "home_team": {
+        "name": "Duke University",
+        "city": "Unknown",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "local_logo_url": "/static/logos/duke-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+      },
+      "away_team": {
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
+      "opponent": "Duke University",
+      "designation": "Away",
+      "is_home": false,
+      "venue": "Orange County Sportsplex",
+      "location": "Orange County Sportsplex, 101 Meadowlands Dr, Hillsborough, NC 27278",
+      "coordinates": {
+        "latitude": 36.0594,
+        "longitude": -79.1065
+      },
+      "status": "Scheduled",
+      "result": "SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "tickets_url": null
+    },
+    {
+      "game_id": "game-vs-georgia-tech-on-01222027-my5801om",
       "season": "2026-2027",
       "start_time": "2027-01-23T01:00:00Z",
       "home_team": {
@@ -6438,7 +6477,7 @@
       "tickets_url": null
     },
     {
-      "game_id": "ecu-away-georgia-tech-20270124",
+      "game_id": "game-vs-georgia-tech-on-01232027-my580z73",
       "season": "2026-2027",
       "start_time": "2027-01-24T01:00:00Z",
       "home_team": {
@@ -6466,6 +6505,78 @@
       "is_home": false,
       "venue": "Atlanta IceForum, Satellite Boulevard Northwest, Duluth, GA, USA",
       "location": "Atlanta IceForum, Satellite Boulevard Northwest, Duluth, GA, USA",
+      "coordinates": null,
+      "status": "Scheduled",
+      "result": "SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "tickets_url": null
+    },
+    {
+      "game_id": "game-vs-georgia-sountern-on-01292027-my58a1a8",
+      "season": "2026-2027",
+      "start_time": "2027-01-29T17:00:00Z",
+      "home_team": {
+        "name": "Georgia Sountern",
+        "city": "Unknown",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": null,
+        "local_logo_url": null,
+        "logo_url": null
+      },
+      "away_team": {
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
+      "opponent": "Georgia Sountern",
+      "designation": "Away",
+      "is_home": false,
+      "venue": "Ghost Pirates Ice Cove",
+      "location": "Ghost Pirates Ice Cove",
+      "coordinates": null,
+      "status": "Scheduled",
+      "result": "SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "tickets_url": null
+    },
+    {
+      "game_id": "game-vs-georgia-sountern-on-01302027-my58axro",
+      "season": "2026-2027",
+      "start_time": "2027-01-30T17:00:00Z",
+      "home_team": {
+        "name": "Georgia Sountern",
+        "city": "Unknown",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": null,
+        "local_logo_url": null,
+        "logo_url": null
+      },
+      "away_team": {
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
+      "opponent": "Georgia Sountern",
+      "designation": "Away",
+      "is_home": false,
+      "venue": "Ghost Pirates Ice Cove",
+      "location": "Ghost Pirates Ice Cove",
       "coordinates": null,
       "status": "Scheduled",
       "result": "SCHEDULED",
