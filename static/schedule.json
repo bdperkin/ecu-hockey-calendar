@@ -6515,18 +6515,8 @@
     {
       "game_id": "game-vs-georgia-sountern-on-01292027-my58a1a8",
       "season": "2026-2027",
-      "start_time": "2027-01-29T17:00:00Z",
+      "start_time": "2027-01-30T02:15:00Z",
       "home_team": {
-        "name": "Georgia Sountern",
-        "city": "Unknown",
-        "state": "NC",
-        "division": "ACHA M2",
-        "conference": "ACCHL",
-        "remote_logo_url": null,
-        "local_logo_url": null,
-        "logo_url": null
-      },
-      "away_team": {
         "name": "East Carolina University",
         "city": "Greenville",
         "state": "NC",
@@ -6536,24 +6526,44 @@
         "local_logo_url": "/static/logos/east-carolina-university.png",
         "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
       },
-      "opponent": "Georgia Sountern",
-      "designation": "Away",
-      "is_home": false,
-      "venue": "Ghost Pirates Ice Cove",
-      "location": "Ghost Pirates Ice Cove",
+      "away_team": {
+        "name": "Georgia Southern",
+        "city": "Unknown",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": null,
+        "local_logo_url": null,
+        "logo_url": null
+      },
+      "opponent": "Georgia Southern",
+      "designation": "Home",
+      "is_home": true,
+      "venue": "Carolina Ice Zone",
+      "location": "Carolina Ice Zone",
       "coordinates": null,
       "status": "Scheduled",
       "result": "SCHEDULED",
       "home_score": null,
       "away_score": null,
-      "tickets_url": null
+      "tickets_url": "https://www.ecuhockey.com/tickets"
     },
     {
       "game_id": "game-vs-georgia-sountern-on-01302027-my58axro",
       "season": "2026-2027",
       "start_time": "2027-01-30T17:00:00Z",
       "home_team": {
-        "name": "Georgia Sountern",
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
+      "away_team": {
+        "name": "Georgia Southern",
         "city": "Unknown",
         "state": "NC",
         "division": "ACHA M2",
@@ -6562,43 +6572,23 @@
         "local_logo_url": null,
         "logo_url": null
       },
-      "away_team": {
-        "name": "East Carolina University",
-        "city": "Greenville",
-        "state": "NC",
-        "division": "ACHA M2",
-        "conference": "ACCHL",
-        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "local_logo_url": "/static/logos/east-carolina-university.png",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
-      },
-      "opponent": "Georgia Sountern",
-      "designation": "Away",
-      "is_home": false,
-      "venue": "Ghost Pirates Ice Cove",
-      "location": "Ghost Pirates Ice Cove",
+      "opponent": "Georgia Southern",
+      "designation": "Home",
+      "is_home": true,
+      "venue": "Carolina Ice Zone",
+      "location": "Carolina Ice Zone",
       "coordinates": null,
       "status": "Scheduled",
       "result": "SCHEDULED",
       "home_score": null,
       "away_score": null,
-      "tickets_url": null
+      "tickets_url": "https://www.ecuhockey.com/tickets"
     },
     {
       "game_id": "game-vs-south-carolina-on-02202027-my6505wo",
       "season": "2026-2027",
       "start_time": "2027-02-20T17:00:00Z",
       "home_team": {
-        "name": "East Carolina University",
-        "city": "Greenville",
-        "state": "NC",
-        "division": "ACHA M2",
-        "conference": "ACCHL",
-        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-        "local_logo_url": "/static/logos/east-carolina-university.png",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
-      },
-      "away_team": {
         "name": "South Carolina",
         "city": "Unknown",
         "state": "NC",
@@ -6608,9 +6598,19 @@
         "local_logo_url": null,
         "logo_url": null
       },
+      "away_team": {
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
       "opponent": "South Carolina",
-      "designation": "Home",
-      "is_home": true,
+      "designation": "Away",
+      "is_home": false,
       "venue": "Flight Adventure Park, Irmo, SC",
       "location": "Flight Adventure Park, Irmo, SC",
       "coordinates": null,
@@ -6618,7 +6618,7 @@
       "result": "SCHEDULED",
       "home_score": null,
       "away_score": null,
-      "tickets_url": "https://www.ecuhockey.com/tickets"
+      "tickets_url": null
     },
     {
       "game_id": "game-vs-south-carolina-on-02212027-my651adl",
