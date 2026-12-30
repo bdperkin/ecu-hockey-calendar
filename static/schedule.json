@@ -1,7 +1,7 @@
 {
   "primary_team": "East Carolina University",
   "season": null,
-  "total_games": 183,
+  "total_games": 184,
   "filters": {
     "season": null,
     "opponent": null,
@@ -6583,6 +6583,42 @@
       "home_score": null,
       "away_score": null,
       "tickets_url": "https://www.ecuhockey.com/tickets"
+    },
+    {
+      "game_id": "game-vs-richmond-university-on-02122027-myaq16ps",
+      "season": "2026-2027",
+      "start_time": "2027-02-13T00:30:00Z",
+      "home_team": {
+        "name": "Richmond University",
+        "city": "Unknown",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": null,
+        "local_logo_url": null,
+        "logo_url": null
+      },
+      "away_team": {
+        "name": "East Carolina University",
+        "city": "Greenville",
+        "state": "NC",
+        "division": "ACHA M2",
+        "conference": "ACCHL",
+        "remote_logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "local_logo_url": "/static/logos/east-carolina-university.png",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+      },
+      "opponent": "Richmond University",
+      "designation": "Away",
+      "is_home": false,
+      "venue": "Richmond",
+      "location": "Richmond",
+      "coordinates": null,
+      "status": "Scheduled",
+      "result": "SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "tickets_url": null
     },
     {
       "game_id": "game-vs-south-carolina-on-02202027-my6505wo",
